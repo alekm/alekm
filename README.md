@@ -23,3 +23,6 @@ Starting places and PoCs for custom projects
 - **[r1mapper](https://github.com/alekm/r1mapper)**: map and LLDP topology views of a RUCKUS One network
 - **[wipi](https://github.com/alekm/wipi)**: Raspberry Pi client farm for Wi-Fi load testing
 - **[r1portvlan](https://github.com/alekm/r1portvlan)**, **[ruckus-reboot](https://github.com/alekm/ruckus-reboot)**, **[cloudpath_mist](https://github.com/alekm/cloudpath_mist)**: smaller scripts and templates
+
+### Elsewhere
+[QRZ: N4OG](https://www.qrz.com/db/N4OG) · [LinkedIn](https://linkedin.com/in/alekmurray)
