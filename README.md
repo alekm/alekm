@@ -10,10 +10,6 @@ Technologist and automation fanatic. I build tools for networks, mesh radios and
 - **[hambot](https://github.com/alekm/hambot)**: Discord bot for ham radio lookups ([hambot.net](https://hambot.net))
 - **[kysdr.com](https://kysdr.com)**: live stats from my ADS-B, ACARS and KiwiSDR receivers
 
-### Dogs
-- **[showdogs.app](https://showdogs.app)**: dog show analytics built from conformation results
-- **[figgy.dog](https://figgy.dog)**: home of Fig, my Border Collie, with her show photos and results
-
 ### RUCKUS and Wi-Fi tools
 Starting places and PoCs for custom projects
 - **[r1_dash_master](https://github.com/alekm/r1_dash_master)**: build RUCKUS One Data Studio dashboards from a simple spec
@@ -23,6 +19,10 @@ Starting places and PoCs for custom projects
 - **[r1mapper](https://github.com/alekm/r1mapper)**: map and LLDP topology views of a RUCKUS One network
 - **[wipi](https://github.com/alekm/wipi)**: Raspberry Pi client farm for Wi-Fi load testing
 - **[r1portvlan](https://github.com/alekm/r1portvlan)**, **[ruckus-reboot](https://github.com/alekm/ruckus-reboot)**, **[cloudpath_mist](https://github.com/alekm/cloudpath_mist)**: smaller scripts and templates
+
+### Dogs
+- **[showdogs.app](https://showdogs.app)**: dog show analytics built from conformation results
+- **[figgy.dog](https://figgy.dog)**: home of Fig, my Border Collie, with her show photos and results
 
 ### Elsewhere
 [QRZ: N4OG](https://www.qrz.com/db/N4OG) · [LinkedIn](https://linkedin.com/in/alekmurray)
