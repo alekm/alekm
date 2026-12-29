@@ -6,8 +6,13 @@ Technologist and automation fanatic. I build tools for networks, mesh radios and
 
 ### Ham radio and mesh
 - **[ct62-p4-shuttle](https://github.com/alekm/ct62-p4-shuttle)**: open hardware MeshCore radio board for the CrowPanel ESP32-P4
-- **[cvqr](https://github.com/alekm/cvqr)**: a few seconds of speech inside an ordinary QR code
-- **[hambot](https://github.com/alekm/hambot)**: Discord bot for ham radio lookups
+- **[cvqr](https://github.com/alekm/cvqr)**: a few seconds of speech inside an ordinary QR code ([try it at cvqr.app](https://cvqr.app))
+- **[hambot](https://github.com/alekm/hambot)**: Discord bot for ham radio lookups ([hambot.net](https://hambot.net))
+- **[kysdr.com](https://kysdr.com)**: live stats from my ADS-B, ACARS and KiwiSDR receivers
+
+### Dogs
+- **[showdogs.app](https://showdogs.app)**: dog show analytics built from conformation results
+- **[figgy.dog](https://figgy.dog)**: home of Fig, my Border Collie, with her show photos and results
 
 ### RUCKUS and Wi-Fi tools
 Starting places and PoCs for custom projects
